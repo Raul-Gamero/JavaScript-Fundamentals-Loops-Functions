@@ -64,3 +64,28 @@ function sumElementsInArray(arr) {
 const fibonacciNumbers = [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89];
 console.log(sumElementsInArray(primeNumbers));
 console.log(sumElementsInArray(fibonacciNumbers));
+
+/**
+ * 4️⃣ Find the Largest Number
+ * Create a function that:
+ * 
+ * Receives an array of numbers
+ * Finds and returns the largest number
+*/
+function findLargestNumber(arr) {
+
+    let largest = arr[0];
+    let i = 1;
+
+    while (i < arr.length) {
+        
+        if (arr[i] > largest) {
+            largest = arr[i];
+        }
+        i++;
+    }
+    return largest;
+}
+console.log(findLargestNumber(primeNumbers));
+console.log(findLargestNumber(fibonacciNumbers));
+console.log(findLargestNumber([-5, -2, -10]));

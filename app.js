@@ -78,7 +78,7 @@ function findLargestNumber(arr) {
     let i = 1;
 
     while (i < arr.length) {
-        
+
         if (arr[i] > largest) {
             largest = arr[i];
         }
@@ -89,3 +89,27 @@ function findLargestNumber(arr) {
 console.log(findLargestNumber(primeNumbers));
 console.log(findLargestNumber(fibonacciNumbers));
 console.log(findLargestNumber([-5, -2, -10]));
+
+/**
+ * 5️⃣ Reverse an Array
+ * Create a function that:
+ * 
+ * Receives an array
+ * Returns a new array in reverse order
+ * Do not use array methods
+*/
+function reverseOrderArray(arr) {
+
+    let reverse = [];
+    let i = arr.length - 1;
+
+    while (i >= 0) {
+        reverse[reverse.length] = arr[i];
+        i--;
+    }
+    return reverse;
+}
+console.log(reverseOrderArray(primeNumbers));
+console.log(reverseOrderArray(fibonacciNumbers));
+console.log(reverseOrderArray([-5, -2, -7, -10, -13]));
+console.log(reverseOrderArray(htmlTags));

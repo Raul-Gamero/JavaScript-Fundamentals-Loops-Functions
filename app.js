@@ -113,3 +113,29 @@ console.log(reverseOrderArray(primeNumbers));
 console.log(reverseOrderArray(fibonacciNumbers));
 console.log(reverseOrderArray([-5, -2, -7, -10, -13]));
 console.log(reverseOrderArray(htmlTags));
+
+/**
+ * 6️⃣ Count a Value
+ * Create a function that:
+ * 
+ * Receives an array and a value
+ * Counts how many times the value appears
+ * Returns the count
+*/
+function countSameValues(arr, value) {
+
+    let counter = 0;
+    let i = 0;
+
+    while (i < arr.length) {
+        if (value === arr[i]) {
+            counter++;
+        }
+        i++;
+    }
+    return counter;
+}
+const diferentValues = ["abc", null, 1, "abc", 2, "abc", null];
+console.log(countSameValues(fibonacciNumbers, 1));
+console.log(countSameValues(diferentValues, "abc"));
+console.log(countSameValues(diferentValues, null));

@@ -139,3 +139,24 @@ const diferentValues = ["abc", null, 1, "abc", 2, "abc", null];
 console.log(countSameValues(fibonacciNumbers, 1));
 console.log(countSameValues(diferentValues, "abc"));
 console.log(countSameValues(diferentValues, null));
+
+/**
+ * 7️⃣ String Loop
+ * Create a function that:
+ * 
+ * Receives a string
+ * Prints each character one by one using a loop
+*/
+function printEachChar(str) {
+
+    let i = 0;
+
+    while (i < str.length) {
+        console.log(`${str[i]}`);
+        i++;
+    }
+}
+const myClass = "refugees code";
+const dummyText = "Lorem ipsum dolor sit amet";
+printEachChar(myClass);
+printEachChar(dummyText);

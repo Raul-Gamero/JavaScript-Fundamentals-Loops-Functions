@@ -41,3 +41,26 @@ function printElementsWithIndex(arr) {
 }
 printElementsWithIndex(htmlTags);
 printElementsWithIndex(primeNumbers);
+
+/**
+ * 3️⃣ Sum of Numbers
+ * Create a function that:
+ * 
+ * Receives an array of numbers
+ * Uses a loop to calculate the sum
+ * Returns the result
+*/
+function sumElementsInArray(arr) {
+
+    let counter = 0;
+    let i = 0;
+
+    while (i < arr.length) {
+        counter += arr[i];
+        i++;
+    }
+    return counter;
+}
+const fibonacciNumbers = [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89];
+console.log(sumElementsInArray(primeNumbers));
+console.log(sumElementsInArray(fibonacciNumbers));

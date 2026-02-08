@@ -160,3 +160,29 @@ const myClass = "refugees code";
 const dummyText = "Lorem ipsum dolor sit amet";
 printEachChar(myClass);
 printEachChar(dummyText);
+
+/**
+ * 8️⃣ Pattern Printing
+ * Create a function that:
+ * 
+ * Receives a number n
+ * Prints the following pattern:
+ * For n = 4:
+ * 
+ * *
+ * **
+ * ***
+ * ****
+*/
+function printPattern(num) {
+
+    let pattern = '';
+
+    for (let i = 0; i < num; i++) {
+        pattern += '*';
+        console.log(pattern);
+    }
+}
+printPattern(7);
+printPattern(5);
+printPattern(3);
